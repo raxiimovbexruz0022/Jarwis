@@ -1,0 +1,6 @@
+{
+  "name": "Jarwis",
+  "description": "AI-driven investment strategist assistant for goal-based portfolio design, interactive what-if scenario modeling, behavioral coaching, and rebalancing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
